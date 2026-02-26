@@ -1,0 +1,98 @@
+{
+  "name": "MaruthuvaOS - Clinic Management SaaS",
+  "description": "Clinic Management SaaS for Traditional Medicine (Siddha, Ayurveda, Homeopathy) with appointment scheduling, case sheet assistance, revenue analytics, and Tamil reminder composition.",
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "User Input",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "appointment_agent",
+      "type": "Agent",
+      "label": "Appointment Assistant Agent",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "casesheet_agent",
+      "type": "Agent",
+      "label": "Case Sheet Assistant Agent",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "revenue_agent",
+      "type": "Agent",
+      "label": "Revenue Insights Agent",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "reminder_agent",
+      "type": "Agent",
+      "label": "Reminder Composer Agent",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "output_node",
+      "type": "Output",
+      "label": "Output",
+      "nodeCategory": "end"
+    }
+  ],
+  "edges": [
+    { "source": "input_node", "target": "appointment_agent" },
+    { "source": "input_node", "target": "casesheet_agent" },
+    { "source": "input_node", "target": "revenue_agent" },
+    { "source": "input_node", "target": "reminder_agent" },
+    { "source": "appointment_agent", "target": "output_node" },
+    { "source": "casesheet_agent", "target": "output_node" },
+    { "source": "revenue_agent", "target": "output_node" },
+    { "source": "reminder_agent", "target": "output_node" }
+  ],
+  "agents": [
+    {
+      "node_id": "appointment_agent",
+      "agent_id": "699f690efb2644accb2d679a",
+      "name": "Appointment Assistant Agent",
+      "model": "gpt-4.1",
+      "provider": "OpenAI",
+      "temperature": 0.3,
+      "top_p": 1,
+      "agent_type": "json",
+      "capabilities": ["text"]
+    },
+    {
+      "node_id": "casesheet_agent",
+      "agent_id": "699f690e1dc006ed3c885e7a",
+      "name": "Case Sheet Assistant Agent",
+      "model": "gpt-4.1",
+      "provider": "OpenAI",
+      "temperature": 0.5,
+      "top_p": 0.95,
+      "agent_type": "json",
+      "capabilities": ["text"]
+    },
+    {
+      "node_id": "revenue_agent",
+      "agent_id": "699f690e4b34ff0a9387f8bf",
+      "name": "Revenue Insights Agent",
+      "model": "gpt-4.1",
+      "provider": "OpenAI",
+      "temperature": 0.4,
+      "top_p": 1,
+      "agent_type": "json",
+      "capabilities": ["text"]
+    },
+    {
+      "node_id": "reminder_agent",
+      "agent_id": "699f690f07c8f438e2209485",
+      "name": "Reminder Composer Agent",
+      "model": "gpt-4.1",
+      "provider": "OpenAI",
+      "temperature": 0.4,
+      "top_p": 1,
+      "agent_type": "json",
+      "capabilities": ["text"]
+    }
+  ]
+}

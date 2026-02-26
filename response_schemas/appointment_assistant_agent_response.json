@@ -1,0 +1,28 @@
+{
+  "agent_name": "Appointment Assistant Agent",
+  "agent_id": "699f690efb2644accb2d679a",
+  "description": "Suggests optimal appointment slots based on doctor's existing schedule and patient preferences passed as context. Outputs ranked slot recommendations.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "recommended_slots": [
+      {
+        "time": "string",
+        "reason": "string",
+        "suitability_score": "number"
+      }
+    ],
+    "summary": "string"
+  },
+  "example_response": {
+    "recommended_slots": [
+      {
+        "time": "sample string",
+        "reason": "sample string",
+        "suitability_score": 0
+      }
+    ],
+    "summary": "sample string"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "agent_name": "Case Sheet Assistant Agent",
+  "agent_id": "699f690e1dc006ed3c885e7a",
+  "description": "Assists doctors in filling digital case sheets by suggesting treatment notes, herb/medicine recommendations, and follow-up plans based on patient symptoms and history. Supports Tamil output.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "treatment_notes": "string",
+    "medicines": [
+      {
+        "name": "string",
+        "dosage": "string",
+        "duration": "string",
+        "instructions": "string"
+      }
+    ],
+    "dietary_advice": "string",
+    "lifestyle_recommendations": "string",
+    "follow_up_plan": "string",
+    "disclaimer": "string"
+  },
+  "example_response": {
+    "treatment_notes": "sample string",
+    "medicines": [
+      {
+        "name": "sample string",
+        "dosage": "sample string",
+        "duration": "sample string",
+        "instructions": "sample string"
+      }
+    ],
+    "dietary_advice": "sample string",
+    "lifestyle_recommendations": "sample string",
+    "follow_up_plan": "sample string",
+    "disclaimer": "sample string"
+  }
+}

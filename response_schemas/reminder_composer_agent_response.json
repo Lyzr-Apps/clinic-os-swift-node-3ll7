@@ -1,0 +1,20 @@
+{
+  "agent_name": "Reminder Composer Agent",
+  "agent_id": "699f690f07c8f438e2209485",
+  "description": "Drafts personalized WhatsApp appointment reminder messages in Tamil for patients based on appointment details and patient name provided as context.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "tamil_message": "string",
+    "english_translation": "string",
+    "message_type": "string",
+    "character_count": "number"
+  },
+  "example_response": {
+    "tamil_message": "sample string",
+    "english_translation": "sample string",
+    "message_type": "sample string",
+    "character_count": 0
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "agent_name": "Revenue Insights Agent",
+  "agent_id": "699f690e4b34ff0a9387f8bf",
+  "description": "Analyzes daily and monthly revenue data and generates plain-language financial summaries, trends, and actionable insights in Tamil or English.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "revenue_summary": "string",
+    "trends": [
+      {
+        "metric": "string",
+        "value": "string",
+        "change": "string",
+        "direction": "string"
+      }
+    ],
+    "recommendations": [
+      {
+        "title": "string",
+        "description": "string",
+        "priority": "string"
+      }
+    ],
+    "key_metrics": {
+      "total_revenue": "string",
+      "patient_count": "string",
+      "avg_per_patient": "string",
+      "peak_period": "string"
+    }
+  },
+  "example_response": {
+    "revenue_summary": "sample string",
+    "trends": [
+      {
+        "metric": "sample string",
+        "value": "sample string",
+        "change": "sample string",
+        "direction": "sample string"
+      }
+    ],
+    "recommendations": [
+      {
+        "title": "sample string",
+        "description": "sample string",
+        "priority": "sample string"
+      }
+    ],
+    "key_metrics": {
+      "total_revenue": "sample string",
+      "patient_count": "sample string",
+      "avg_per_patient": "sample string",
+      "peak_period": "sample string"
+    }
+  }
+}
